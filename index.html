@@ -4,11 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MRTPO: Each Reward to Its Relevant Tokens — Reward-Specific Token-Level Credit Assignment for Multi-Reward RL</title>
-  <meta name="description" content="MRTPO assigns each reward's advantage to the tokens relevant to it. The policy replays its own response with and without each reward's verifier information; the per-token Jensen–Shannon distance decides where that reward's advantage goes.">
-  <meta property="og:title" content="Each Reward to Its Relevant Tokens: Reward-Specific Token-Level Credit Assignment for Multi-Reward RL">
-  <meta property="og:description" content="GDPO tells a multi-reward learner which rewards a response earned. MRTPO also tells it which tokens earned each of them.">
-  <meta property="og:image" content="static/img/og_preview.png">
+  <meta name="description" content="MRTPO performs reward-specific token-level credit assignment for multi-reward RL of LLMs using verifier replay and Jensen–Shannon distance, outperforming GDPO.">
+  <meta name="keywords" content="MRTPO, Multi-Reward RL, Token-Level Credit Assignment, RLVR, Verifiable Rewards, GDPO, GRPO, LLM Reinforcement Learning, Text-to-SQL, Tool Calling, Instruction Following">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://zhaihaotian.github.io/MRTPO/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MRTPO">
+  <meta property="og:url" content="https://zhaihaotian.github.io/MRTPO/">
+  <meta property="og:title" content="MRTPO: Each Reward to Its Relevant Tokens — Reward-Specific Token-Level Credit Assignment for Multi-Reward RL">
+  <meta property="og:description" content="GDPO tells a multi-reward learner which rewards a response earned. MRTPO also tells it which tokens earned each of them, outperforming GDPO across 6 models.">
+  <meta property="og:image" content="https://zhaihaotian.github.io/MRTPO/static/img/og_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MRTPO: Reward-specific token-level credit assignment for multi-reward reinforcement learning">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MRTPO: Each Reward to Its Relevant Tokens">
+  <meta name="twitter:description" content="Reward-specific token-level credit assignment for multi-reward RL of LLMs using verifier replay and Jensen–Shannon distance.">
+  <meta name="twitter:image" content="https://zhaihaotian.github.io/MRTPO/static/img/og_preview.png">
+  <meta name="citation_title" content="Each Reward to Its Relevant Tokens: Reward-Specific Token-Level Credit Assignment for Multi-Reward RL">
+  <meta name="citation_author" content="Skylar Zhai">
+  <meta name="citation_author" content="Haonan Wang">
+  <meta name="citation_author" content="Zhining Liu">
+  <meta name="citation_author" content="Linxin Song">
+  <meta name="citation_author" content="Xuwei Ding">
+  <meta name="citation_author" content="Jingcheng Liang">
+  <meta name="citation_author" content="Jian Kang">
+  <meta name="citation_publication_date" content="2026/10/15">
+  <meta name="citation_arxiv_id" content="2610.21439">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.21439">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Each Reward to Its Relevant Tokens: Reward-Specific Token-Level Credit Assignment for Multi-Reward RL",
+    "alternateName": "MRTPO",
+    "description": "MRTPO performs reward-specific token-level credit assignment for multi-reward RL of LLMs using verifier replay and Jensen-Shannon distance, outperforming GDPO across text-to-SQL, instruction following, and tool calling.",
+    "url": "https://zhaihaotian.github.io/MRTPO/",
+    "mainEntityOfPage": "https://zhaihaotian.github.io/MRTPO/",
+    "image": "https://zhaihaotian.github.io/MRTPO/static/img/og_preview.png",
+    "datePublished": "2026-10-15",
+    "author": [
+      {"@type": "Person", "name": "Skylar Zhai", "url": "https://skylarrrzhai.com/"},
+      {"@type": "Person", "name": "Haonan Wang", "url": "https://haonan3.github.io/"},
+      {"@type": "Person", "name": "Zhining Liu", "url": "https://zhiningliu.com/"},
+      {"@type": "Person", "name": "Linxin Song", "url": "https://linxins.net/"},
+      {"@type": "Person", "name": "Xuwei Ding", "url": "https://xuweid.com/"},
+      {"@type": "Person", "name": "Jingcheng Liang", "url": "https://leo-leung04.github.io/"},
+      {"@type": "Person", "name": "Jian Kang", "url": "https://jiank2.github.io/"}
+    ],
+    "keywords": ["MRTPO", "Multi-Reward RL", "Token-Level Credit Assignment", "RLVR", "GDPO", "GRPO", "LLM"],
+    "sameAs": [
+      "https://arxiv.org/abs/2610.21439",
+      "https://github.com/zhaihaotian/MRTPO",
+      "https://huggingface.co/papers/2610.21439"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
